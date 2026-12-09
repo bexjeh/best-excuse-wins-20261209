@@ -10,6 +10,7 @@ confidence was being negotiated with a version suffix.
 import os
 
 # One sentence, one excuse: the whole entry, written for this bounty.
+# The program only writes one fixed sentence: no randomness, no arguments, the excuse is baked in.
 LINE = "I missed the deadline because I finished on time, then spent three hours deciding whether 'final_final_v2' sounded confident enough to send."
 
 
